@@ -1,0 +1,8 @@
+2026-11-21 23:41:37 Extract: 1852 orders, 108 products, 20 teams, 120 matches
+2026-11-21 23:41:37 Clean products:105 products
+2026-11-21 23:41:38 Split orders: 1800 valid, 52 rejected
+2026-11-21 23:41:38 Team results: 238 rows, windows: 952 rows
+2026-11-21 23:41:38 Sales after results: 4 rows
+2026-11-21 23:41:38 Load: {'clean_orders.parquet': 1800, 'rejected_orders.csv': 52, 'products.csv': 105, 'league_table.csv': 20, 'revenue_by_team.csv': 20, 'revenue_by_category.csv': 5, 'sales_after_results.csv': 4}
+2026-11-21 23:41:38 Plot saved: sales_after_results.png
+2026-11-21 23:41:38 Summary: {'total_rows': 1852, 'duplicates': 12, 'valid_rows': 1800, 'rejected_rows': 52, 'total_revenue': 10045400.0, 'files_written': 8}
